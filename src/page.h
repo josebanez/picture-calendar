@@ -470,7 +470,7 @@ $('backup').onclick=async()=>{
   let batch=[],bytes=0,part=0,done=0;
   const flush=async()=>{
     if(!batch.length)return;
-    save(zipOf(batch),'picturecalendar-backup-'+day+'-'+(++part)+'.zip');
+    save(zipOf(batch),'picture-calendar-backup-'+day+'-'+(++part)+'.zip');
     batch=[];bytes=0;await tick();
   };
   try{

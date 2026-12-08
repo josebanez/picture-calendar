@@ -48,7 +48,7 @@ cp include/secrets.example.h include/secrets.h
 1. Install VS Code, then **PlatformIO IDE** from its Extensions view
    (`Ctrl+Shift+X`). Restart VS Code when it asks. PlatformIO Core (the `pio`
    command) comes with it.
-2. `File > Open Folder...` and choose the `picturecalendar` folder, the one
+2. `File > Open Folder...` and choose the `picture-calendar` folder, the one
    with `platformio.ini` in it. The first open downloads the same toolchain
    and libraries as the first CLI build.
 3. Connect the reTerminal with USB-C, straight to the computer rather than
